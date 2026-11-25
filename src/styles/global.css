@@ -400,9 +400,9 @@ a:hover {
   inset: 0;
   pointer-events: none;
   background: radial-gradient(
-    ellipse 40% 45% at 90% 100%,
-    rgba(50, 152, 195, 0.281),
-    transparent 70%
+    ellipse 40% 45% at 100% 100%,
+    rgba(50, 152, 195, 0.371),
+    transparent 80%
   );
   filter: blur(20px);
   opacity: 2;
@@ -422,17 +422,15 @@ a:hover {
     transparent 95%
   ),
     radial-gradient(
-      ellipse 150% 60% at 90% -20%,
+      ellipse 150% 60% at 100% -20%,
       rgb(192, 15, 89, 0.4),
       transparent 82%
     ), 
     radial-gradient(
       ellipse 70% 50% at -25% 0%,
-    rgba(167, 54, 254, 0.458),
-    transparent 110%
-    );;
-
-    
+    rgba(167, 54, 254, 0.3),
+    transparent 95%
+    );    
   animation: orbFloatLeft 10s ease-in-out infinite alternate;
   transform-origin: center;
 }
@@ -1609,6 +1607,49 @@ a:hover {
   .about__layout::before {
     top: 0;
   }
+
+
+  
+#site-background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 70% 40% at 100% 100%,
+    rgba(50, 152, 195, 0.334),
+    transparent 75%
+  );
+  animation: orbFloat 15s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+
+
+#site-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 70% 50% at 35% 0%,
+    rgba(211, 54, 254, 0.173),
+    transparent 95%
+  ),
+    radial-gradient(
+      ellipse 150% 60% at 100% -20%,
+      rgb(192, 15, 89, 0.4),
+      transparent 82%
+    ), 
+    radial-gradient(
+      ellipse 70% 40% at -25% 0%,
+    rgba(167, 54, 254, 0.3),
+    transparent 95%
+    );    
+  animation: orbFloatLeft 10s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+
+
 }
 
 
